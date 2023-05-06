@@ -1,6 +1,6 @@
 # Tính năng của web boardgame
 
-[[File:./Img/home.jpg|thumb|center|alt=description of image|width=500px]]
+[[File:=https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/home.jpg|thumb|center|alt=description of image|width=500px]]
 
 **1. Đăng nhập:**
 > Khách hàng nhập tk,mk để đăng nhập

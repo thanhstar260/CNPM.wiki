@@ -1,6 +1,6 @@
 # Tính năng của web boardgame
 
-[[File:home.jpg|thumb|center|alt=description of image|width=500px]]
+[[File:./Img/home.jpg|thumb|center|alt=description of image|width=500px]]
 
 **1. Đăng nhập:**
 > Khách hàng nhập tk,mk để đăng nhập

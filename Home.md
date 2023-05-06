@@ -9,6 +9,7 @@
 
 **2. Thêm vào giỏ hàng:**
 > Khách hàng bấm vào chữ "thêm vào giỏ hàng" dưới sản phẩm để thêm
+>
 >![alt text](https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/them_gio_hang.png)
 
 **3. Xem nhanh:**

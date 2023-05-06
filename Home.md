@@ -1,57 +1,48 @@
+# User story
+> Với tư cách người thuê, tôi muốn biết những boardgame nào có thể thuê được và những thông tin liên quan. Bên cạnh đó, tôi cũng muốn tìm kiếm boardgame theo tên, thời lượng, ... 
+# Khảo sát nghiệp vụ
 # Tính năng của web boardgame
-
->![home page](https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/home.jpg)
-
 **1. Đăng nhập:**
-> Khách hàng nhập tk,mk để đăng nhập
->
->![alt text](https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/log_in.png)
+> Khách hàng nhập tài khoản( là số điện thoại hoặc gmail đã đăng kí tài khoản), mật khẩu để đăng nhập
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/log_in.png" width="400" height="300">
 
-**2. Thêm vào giỏ hàng:**
-> Khách hàng bấm vào chữ "thêm vào giỏ hàng" dưới sản phẩm để thêm
->
->![alt text](https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/them_gio_hang.png)
+**2. Tạo tài khoản:**
 
 **3. Xem nhanh:**
-> KH bấm vào "Xem nhanh" ở ô sản phẩm khi trỏ chuột vào để thấy chi tiết sản phẩm gồm tên sản phẩm, số tiền, thông tin mô tả, hình ảnh chi tiết về sp.
->
->![alt text](https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/xem_nhanh.png)
->![alt text](https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/xem_nhanh1.png)
+> Khi khách hàng đưa chuột vào ảnh sản phẩm, nút "Xem nhanh" sẽ hiển thị.<br>
+> Khách hàng bấm vào "Xem nhanh" khi muốn biết thêm một số thông tin sơ lược về sản phẩm.<br>
+> Thông tin sơ lược về sản phẩm bao gồm tên sản phẩm, giá thuê mặc định, thông tin mô tả, một số hình ảnh thêm của sản phẩm,...
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/xem_nhanh0.png"> 
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/xem_nhanh1.png"> 
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/xem_nhanh.png" width="500" height="370">
 
-**4. Sắp xếp các sản phẩm theo thứ tự:**
-> KH chọn kiểu sắp xếp :
+**4. Sắp xếp và hiển thị các sản phẩm:**
+> Khách hàng có thể chọn kiểu 1 trong các kiểu sắp xếp để hiển thị danh sách sản phẩm:
 > * Mặc định: random
 > * Độ phổ biến: Nhiều người thuê nhất cao nhất $\rightarrow$ thấp nhất
 > * Đánh giá: Được đánh giá cao nhất $\rightarrow$ thấp nhất
 > * Mới nhất: theo thời gian phát hành
 > * Giá: từ cao $\rightarrow$ thấp or từ thấp $\rightarrow$ cao
->
->![alt text](https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/sap_xep.png)
-
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/sap_xep.png">
 
 **5. Lọc các sản phẩm theo giá:**
-> Chọn mức giá để hiện thị các sản phẩm có giá $\leq$ mức giá đã chọn
->
->![alt text](https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/loc.png)
+> Khách hàng kéo thả trên thanh trượt ở mục "LOC" để chọn giá <br>
+> Trang web sẽ hiện thị các sản phẩm có giá $\leq$ mức giá đã chọn
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/loc.png" width="300" height="200"> 
 
-**6. Tìm kiếm theo tên boardgame**
->
->![alt text](https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/search.png)
+**6. Tìm kiếm theo tên boardgame** <br>
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/search.png" width="500" height="100" >
 
-**7. Xem giỏ hàng:**
-> Xem các sản phẩm đã thêm vào,và chọn đặt trước
->
->![alt text](https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/gio_hang.png)
+**7. Xem giỏ hàng:** <br>
 
-**8. Sản phẩm đang giảm giá**
->
->![alt text](https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/giam_gia.png)
+**8. Hiển thị các sản phẩm đang giảm giá** <br>
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/giam_gia.png" width="300" height="350">
 
 **9. Thêm sản phẩm vào mục yêu thích**
->
->![alt text](https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/yeu_thich.png)
 
 **10. Thông tin sản phẩm**
-> Hiển thị thông tin sản phẩm khi click chuột vào sản phẩm đã chọn
->
->![alt text](https://github.com/thanhstar260/CNPM/blob/6c72fbabc7d509f1cc72c2cdfbc38bd1e5ebf162/Img/thong_tin.jpg)
+> Click vào sản phẩm, trang web sẽ chuyển hướng đến trang thông tin sản phẩm, thể hiện chi tiết thông tin của từng sản phẩm bao gồm: tên, đánh giá, còn bao nhiêu bộ trong kho, mức giá thuê theo ngày, nhà phát hành, độ tuổi phù hợp cho người chơi, số lượng người chơi và thời lượng.
+
+**11. Gửi yêu cầu thuê**
+# Cấu trúc website
+# Website layout

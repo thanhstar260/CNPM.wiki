@@ -47,9 +47,11 @@
 # Cấu trúc website
 # Website layout
 ## Header
-Bao gồm
 ### Banner
 ### Site id
 ### Search bar
 ### Log in
 ### Navigation bar
+# Banner
+# Content
+

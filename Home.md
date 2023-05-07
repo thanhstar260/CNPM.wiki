@@ -48,6 +48,7 @@
 # Website layout
 ## Header
 ### Banner
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/top_banner.png" width="400" height="300">
 ### Logo
 ### Search bar
 ### Log in

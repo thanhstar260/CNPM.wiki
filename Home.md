@@ -64,32 +64,32 @@
 ### Navigation bar
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/navigation.png">
 
-# Banner
+## Banner
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/banner.png">
 
-# Content
+## Content
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Content/Content.png">
 
-## Sort
+### Sort
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Content/sort.png">
 
-## Item list
+### Item list
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Content/item_list.png">
 
-## Sub item list
+### Sub item list
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Content/sub_item_list.png">
 
-## Filter
+### Filter
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/Screenshot%202023-05-07%20193903.png">
 
-# Footer
+## Footer
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Footer/Footer.png">
 
-## Information
+### Information
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Footer/Info.png">
 
-## Copyright
+### Copyright
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Footer/Copyright.png"> 
 
-# Website layout
+## Website layout
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/layout/index.png">

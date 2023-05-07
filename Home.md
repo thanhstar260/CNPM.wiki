@@ -92,3 +92,5 @@
 ## Copyright
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Footer/Copyright.png"> 
 
+# Website layout
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/layout/index.png">

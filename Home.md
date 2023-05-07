@@ -47,6 +47,8 @@
 # Cấu trúc website
 # Website layout
 ## Header
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/header.png">
+
 ### Banner
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/top_banner.png">
 
@@ -55,6 +57,8 @@
 
 
 ### Search bar
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/Screenshot%202023-05-07%20193903.png">
+
 ### Log in
 ### Navigation bar
 # Banner

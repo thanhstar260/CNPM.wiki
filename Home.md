@@ -59,15 +59,36 @@
 ### Search bar
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/Screenshot%202023-05-07%20193903.png">
 
-### Log in
+### Log in (Modal)
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/log_in.png">
+
 ### Navigation bar
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/navigation.png">
+
 # Banner
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/banner.png">
+
 # Content
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Content/Content.png">
+
 ## Sort
-## Content
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Content/sort.png">
+
+## Item list
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Content/item_list.png">
+
+## Sub item list
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Content/sub_item_list.png">
+
 ## Filter
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/Screenshot%202023-05-07%20193903.png">
+
 # Footer
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Footer/Footer.png">
+
 ## Information
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Footer/Info.png">
+
 ## Copyright
-# 
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Footer/Copyright.png"> 
 

@@ -45,7 +45,6 @@
 
 **11. Gửi yêu cầu thuê**
 # Cấu trúc website
-# Website layout
 ## Header
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/header.png">
 

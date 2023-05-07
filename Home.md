@@ -54,4 +54,5 @@
 ### Navigation bar
 # Banner
 # Content
+# Filter
 

@@ -48,7 +48,7 @@
 # Website layout
 ## Header
 ### Banner
-### Site id
+### Logo
 ### Search bar
 ### Log in
 ### Navigation bar

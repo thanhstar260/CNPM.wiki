@@ -49,7 +49,11 @@
 ## Header
 ### Banner
 <img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/top_banner.png">
+
 ### Logo
+<img src="https://github.com/thanhstar260/CNPM/blob/master/Img/Header/logo.png">
+
+
 ### Search bar
 ### Log in
 ### Navigation bar

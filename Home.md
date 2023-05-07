@@ -54,5 +54,11 @@
 ### Navigation bar
 # Banner
 # Content
-# Filter
+## Sort
+## Content
+## Filter
+# Footer
+## Information
+## Copyright
+# 
 

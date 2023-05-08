@@ -2,7 +2,7 @@
 > Với tư cách là người cho thuê, tôi muốn quản lý được các vật phẩm đang cho thuê (thêm, xóa, điều chỉnh, xem)
 
 # Tính năng của app boardgame
-**1. Login
+**1. Login:**
 > Chủ shop phải đăng nhập vào bằng tài khoản của chủ shop để sử dụng chương trình <br>
 
 **2. Hiển thị yêu cầu thuê:**

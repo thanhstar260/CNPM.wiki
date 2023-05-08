@@ -1,6 +1,11 @@
 # User story
-> Với tư cách người thuê, tôi muốn biết những boardgame nào có thể thuê được và những thông tin liên quan. Bên cạnh đó, tôi cũng muốn tìm kiếm boardgame theo tên, thời lượng, ... 
+> Với tư cách người thuê, tôi muốn biết những boardgame nào có thể thuê được và những thông tin liên quan như giá thuê, hình ảnh, ... <br>
+Bên cạnh đó, tôi cũng muốn tìm kiếm boardgame theo tên, thời lượng, ...  Biết được những boardgame nào đang giảm giá. <br>
 # Khảo sát nghiệp vụ
+> Bạn muốn trong website có những thành phần gì? <br>
+> Bạn muốn sử dụng màu sắc, font chữ, style như thế nào cho website: màu mè, tối giản, bayby, sang trọng, thanh lịch, ... <br>
+> Bạn muốn website mình có những chức năng gì? vd đặt hàng, thanh toán online, chat với khách, ...<br>
+
 # Tính năng của web boardgame
 **1. Đăng nhập:**
 > Khách hàng nhập tài khoản( là số điện thoại hoặc gmail đã đăng kí tài khoản), mật khẩu để đăng nhập

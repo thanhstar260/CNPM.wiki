@@ -1,6 +1,6 @@
 # User story
 > Với tư cách người thuê, tôi muốn biết những boardgame nào có thể thuê được và những thông tin liên quan như giá thuê, hình ảnh, ... <br>
-Bên cạnh đó, tôi cũng muốn tìm kiếm boardgame theo tên, thời lượng, ...  Biết được những boardgame nào đang giảm giá. <br>
+> Bên cạnh đó, tôi cũng muốn tìm kiếm boardgame theo tên, thời lượng, ...  Biết được những boardgame nào đang giảm giá. <br>
 # Khảo sát nghiệp vụ
 > Bạn muốn trong website có những thành phần gì? <br>
 > Bạn muốn sử dụng màu sắc, font chữ, style như thế nào cho website: màu mè, tối giản, bayby, sang trọng, thanh lịch, ... <br>

@@ -6,4 +6,4 @@ Khi khách hàng gặp nhân viên và nhận được thông tin về đơn hà
 Lúc này nhân viên sẽ kiểm tra và xác nhận lại về thông tin đơn hàng như mã đơn hàng, một số thông tin cá nhân của khách hàng như họ tên,số điện thoại, địa chỉ, email.
 
 ## Duyệt đơn hàng 
-Sau khi kiểm tra và xác nhận thông tin của đơn hàng, nhân viên sẽ chọn duyệt đơn hàng và đưa sách cho khách mượn, lúc này [tình trạng đơn hàng](*) sẽ chuyển thành đang cho mượn
+Sau khi kiểm tra và xác nhận thông tin của đơn hàng, nhân viên sẽ chọn duyệt đơn hàng và đưa sách cho khách mượn, lúc này [tình trạng đơn hàng](https://github.com/thanhstar260/CNPM/wiki/T%C3%ACnh-tr%E1%BA%A1ng-%C4%91%C6%A1n-h%C3%A0ng) sẽ chuyển thành đang cho mượn

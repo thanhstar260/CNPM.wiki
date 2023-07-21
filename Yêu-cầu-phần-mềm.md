@@ -1,0 +1,5 @@
+| STT  | Product Backlog | Chức năng | Phần mềm |
+| ------------- | ------------- | ------------- | ------------- |
+| 1 | Hiện thị danh sách các đầu sách | 1. [Xem danh sách các đầu sách](#): Người dùng có thể xem danh sách các đầu sách đang có trong cửa hàng.Danh sách này sẽ hiện ảnh bìa cuốn sách cùng với tên và số lượng còn lại trong kho<br/>2.[Xem chi tiết các đầu sách](#): Người dùng có thể xem thông tin về một đầu sách cụ thể nào đó như tên sách, hình ảnh, tác giả,... | 1. Truy vấn dữ liệu: Phần mềm sẽ truy cập database để lấy thông tin của các đầu sách <br/> 2.Hiển thị danh sách: Phần mềm sẽ hiện thị danh sách các đầu sách với một số thông tin cơ bản <br/> 3.Hiển thị chi tiết: Phần mềm sẽ hiện thị tất cả thông tin của một cuốn sách khi người dùng chọn nó |
+| 2 | Lọc và tìm kiếm các đầu sách | 2. [Tìm kiếm sách](#): Người dùng ấn vào ô tìm kiếm và nhập một thông tin nào đó | Tìm kiếm dữ liêu: Phần mềm sẽ tìm kiếm các đầu sách trùng với các thông tin đã nhập vào|
+| 3 | 
